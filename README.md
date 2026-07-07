@@ -1,5 +1,7 @@
 # E-commerce Analysis Project
 
+**Author:** Harsh Pandey
+
 ## Overview
 This project provides an in-depth analysis of e-commerce data using Python, SQL, and Power BI. By utilizing advanced SQL queries for detailed analysis and creating an interactive Power BI dashboard, it uncovers valuable insights into customer behavior, sales trends, and product performance. The project was inspired by the [Target Dataset from Kaggle](https://www.kaggle.com/datasets/devarajv88/target-dataset?select=products.csv), which includes essential data about products, sales, and customer demographics.
 
@@ -49,8 +51,8 @@ The Power BI dashboard provides a user-friendly, interactive experience, making 
 - Filter data by dimensions such as product category, time period, and region.
 - Understand trends and patterns intuitively through visualizations.
 
-![Dashboard Page 1](https://github.com/NIKITA320495/E-commerce-Analysis/blob/main/Dashboard/E-commerce%20dashboard1_pages-to-jpg-0001.jpg)
-![Dashboard Page 2](https://github.com/NIKITA320495/E-commerce-Analysis/blob/main/Dashboard/E-commerce%20dashboard_pages-to-jpg-0002.jpg)
+![Dashboard Page 1](Dashboard/E-commerce%20dashboard1_pages-to-jpg-0001.jpg)
+![Dashboard Page 2](Dashboard/E-commerce%20dashboard_pages-to-jpg-0002.jpg)
 
 The Power BI report file is included in the repository.
 

@@ -24,7 +24,7 @@ conn = pymysql.connect(
 cursor = conn.cursor()
 
 # Folder containing the CSV files
-folder_path = r'C:\Users\Nikita\Desktop\Data science projects\E-commerce\datasets'
+folder_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datasets')
 def get_sql_type(dtype):
     if pd.api.types.is_integer_dtype(dtype):
         return 'INT'
